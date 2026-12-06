@@ -57,6 +57,6 @@ const styles = StyleSheet.create({
   title: { fontSize: 26, fontWeight: 'bold', textAlign: 'center' },
   count: { fontSize: 16, marginVertical: 10 },
   empty: { textAlign: 'center', fontSize: 18, marginTop: 20 },
-  footer: { paddingTop: 10, borderTopWidth: 1, borderColor: '#999' },
+  footer: { paddingTop: 10, paddingBottom:60, borderTopWidth: 1, borderColor: '#999' },
   summary: { fontSize: 18, marginBottom: 4 },
 });
